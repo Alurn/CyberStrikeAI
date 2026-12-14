@@ -1,0 +1,50 @@
+# Compiled binaries
+/cyberstrike-ai
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Local configuration (keep config.example.yaml tracked)
+/config.yaml
+.env
+.env.*
+
+# Runtime data, logs, and temporary files
+/data/
+/log/
+/logs/
+/tmp/
+/chat_uploads/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.log
+
+# Python virtual environments & caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Node / JS
+node_modules/
+
+# Java / Gradle / Maven (Burp plugin build caches)
+.gradle/
+build/
+target/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
