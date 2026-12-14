@@ -22,8 +22,8 @@ error() { echo -e "${RED}❌ $1${NC}"; }
 note() { echo -e "${CYAN}ℹ️  $1${NC}"; }
 
 # Temporary mirror/proxy settings (only effective in this script)
-PIP_INDEX_URL="${PIP_INDEX_URL:-https://pypi.tuna.tsinghua.edu.cn/simple}"
-GOPROXY="${GOPROXY:-https://goproxy.cn,direct}"
+PIP_INDEX_URL="${PIP_INDEX_URL:-https://pypi.org/simple}"
+GOPROXY="${GOPROXY:-https://proxy.golang.org,direct}"
 
 # Save original env vars (for restoration)
 ORIGINAL_PIP_INDEX_URL="${PIP_INDEX_URL:-}"
